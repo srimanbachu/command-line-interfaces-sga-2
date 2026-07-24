@@ -1,0 +1,19 @@
+Sample submissions created.
+Submission processing report
+Files processed: 3
+Duplicate files: 1
+Unique files backed up: 2
+Duplicate details: Question1/sample_backup/duplicate_report.txt
+Errors: Question1/sample_backup/errors.log
+Question1/sample_backup/duplicate_report.txt
+Question1/sample_backup/errors.log
+Question1/sample_backup/files/student_102/copied_assignment.txt
+Question1/sample_backup/files/student_103/assignment.txt
+Question1/sample_backup/summary.txt
+
+Duplicate report:
+DUPLICATE: Question1/sample_submissions/student 101/assignment.txt
+  matches: Question1/sample_submissions/student_102/copied_assignment.txt
+
+Error log byte count:
+       0 Question1/sample_backup/errors.log

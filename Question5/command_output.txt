@@ -1,0 +1,20 @@
+$ vim --version | head -5
+VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Apr 18 2026 20:29:32)
+macOS version - arm64
+Included patches: 1-1752
+Compiled by root@apple.com
+Normal version without GUI.  Features included (+) or not (-):
+
+$ vim -Nu NONE -n -es +"set swapfile? undofile? backup? writebackup?" +qa 2>&1
+  swapfilenoundofilenobackup  writebackup
+
+$ vim -r
+Swap files found:
+   In current directory:
+      -- none --
+   In directory ~/tmp:
+      -- none --
+   In directory /var/tmp:
+      -- none --
+   In directory /tmp:
+      -- none --

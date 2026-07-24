@@ -1,0 +1,6 @@
+Submission processing report
+Files processed: 3
+Duplicate files: 1
+Unique files backed up: 2
+Duplicate details: Question1/sample_backup/duplicate_report.txt
+Errors: Question1/sample_backup/errors.log

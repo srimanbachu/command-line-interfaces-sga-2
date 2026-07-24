@@ -1,0 +1,8 @@
+Created employees.dat with permission mode 0600
+Wrote 3 fixed-size employee records
+Updated record 1 salary in place (employee ID 1002)
+Record 0: id=1001, name=Asha Rao, salary=52000.00
+Record 1: id=1002, name=Bilal Khan, salary=65000.00
+Record 2: id=1003, name=Chen Li, salary=57500.00
+Closed the file descriptor
+-rw-------@ 1 sriman  staff  144 Jul 24 22:31 employees.dat

@@ -1,0 +1,14 @@
+Parent created child 0 with PID 44487
+Child 0 started (PID 44487)
+Parent created child 1 with PID 44488
+Child 1 started (PID 44488)
+Parent created child 2 with PID 44489
+Child 2 started (PID 44489)
+Child 0 completed normally
+Parent reaped PID 44487; exit status=0
+Child 1 completed normally
+Parent reaped PID 44488; exit status=1
+PID 44489 timed out; sending SIGTERM
+PID 44489 ignored SIGTERM; sending SIGKILL
+Parent reaped PID 44489; signal=9
+All children were reaped; no zombies remain.

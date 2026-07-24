@@ -1,0 +1,2 @@
+2026-07-24 22:31:40 ERROR database connection timed out
+2026-07-24 22:31:42 ERROR retry limit exceeded

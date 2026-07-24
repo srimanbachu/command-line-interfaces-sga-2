@@ -1,0 +1,15 @@
+$ tail -n +1 application.log 2>/dev/null | tee displayed_entries.txt | grep --line-buffered ERROR >>error_report.txt 2>>monitor_errors.log
+
+Displayed entries:
+2026-07-24 22:31:38 INFO server started
+2026-07-24 22:31:39 INFO request completed status=200
+2026-07-24 22:31:40 ERROR database connection timed out
+2026-07-24 22:31:41 WARN retrying database connection
+2026-07-24 22:31:42 ERROR retry limit exceeded
+
+ERROR report:
+2026-07-24 22:31:40 ERROR database connection timed out
+2026-07-24 22:31:42 ERROR retry limit exceeded
+
+Suppressed-diagnostic log byte count:
+       0 monitor_errors.log
